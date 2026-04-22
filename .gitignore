@@ -1,0 +1,34 @@
+# Secrets - NEVER commit
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+pip_cache/
+
+# Logs & trading state (personal data)
+logs/
+
+# Large training artifacts not needed for running
+data/lstm_*.pt
+data/lstm_*.pkl
+data/lstm_*.png
+data/rl_ppo_model.zip
+data/rl_ppo_v2_model.zip
+data/rl_ppo_v3_5m_model.zip
+data/rl_ppo_v4_model.zip
+data/rl_ppo_v5_model.zip
+data/rl_ppo_v6*.zip
+data/rl_ppo_v7_model.zip
+data/xgb_model.pkl
+data/xgb_scaler.pkl
+data/rl_v11_scaler.pkl
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
